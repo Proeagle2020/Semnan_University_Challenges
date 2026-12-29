@@ -50,6 +50,7 @@
 
 
 ****************************************************************************************************************************************************************
+<img width="1774" height="887" alt="Futuristic Robot Controller Competition Poster" src="https://github.com/user-attachments/assets/77fc03a7-9fe2-4c3a-a179-4de983c3be60" />
 
 🤖 Simulation of the National Robot Controller Design Competition (Webots 2025)
 
